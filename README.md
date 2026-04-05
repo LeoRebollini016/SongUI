@@ -18,7 +18,8 @@ Construida con Python, tkinter y [yt-dlp](https://github.com/yt-dlp/yt-dlp).
 
 ## 📸 Captura de pantalla
 
-> *(Agregá una captura aquí una vez que la app esté corriendo)*
+<img width="637" height="717" alt="SongUi" src="https://github.com/user-attachments/assets/4bb960fd-7e29-44bc-a317-a3fb00848ae8" />
+
 
 ---
 
